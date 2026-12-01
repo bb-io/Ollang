@@ -65,9 +65,3 @@ Actions that create or modify orders require sufficient Ollang credits and an or
 Do you want to use this app or do you have feedback on our implementation? Reach out to us using the [established channels](https://www.blackbird.io/) or create an issue.
 
 <!-- end docs -->
-
-## Read-only integration tests
-
-Copy `Tests.Ollang/appsettings.json.example` to the ignored `Tests.Ollang/appsettings.json`. Fill in the existing connection token and the `ProjectFolderTests` fields with a project, its folder, and their expected values. Keep account-specific IDs and names in this local file only.
-
-Run `dotnet test --filter FullyQualifiedName~ProjectFolder` for the new validation and read-only API tests. Live tests are reported as skipped/inconclusive when credentials or acceptance settings are missing. The existing test suite includes uploads and other operations, so this filter avoids those tests.
