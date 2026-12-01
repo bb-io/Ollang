@@ -29,6 +29,14 @@ Ollang uses the production Integration API at `https://api-integration.ollang.co
 - **Request human review** submits an eligible completed or delivered order for professional review.
 - **Re-run order** reprocesses an eligible AI order, optionally including its connected dependency chain.
 
+### Projects
+
+- **Get project** returns Project ID, Name, Folder ID, Source language, Created at, and Orders count. 
+
+### Folders
+
+- **Get folder** returns Folder ID, Name, Type, Hex color, Created at, and Project count. 
+
 ### Files
 
 - **Upload source file** uploads a source asset and returns the ID of the newly created Ollang project. The optional folder input lets you create it inside an existing folder.
