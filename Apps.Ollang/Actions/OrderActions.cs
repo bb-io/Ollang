@@ -67,8 +67,7 @@ public class OrderActions(
         var result = await SearchOrders(input);
         return result.Orders.FirstOrDefault(order =>
             (string.IsNullOrWhiteSpace(input.ProjectId) || string.Equals(order.ProjectId, input.ProjectId, StringComparison.Ordinal)) &&
-            (string.IsNullOrWhiteSpace(input.TargetLanguage) || string.Equals(order.TargetLanguage, input.TargetLanguage, StringComparison.OrdinalIgnoreCase)))
-            ?? throw new PluginApplicationException("No order found matching the provided search criteria.");
+            (string.IsNullOrWhiteSpace(input.TargetLanguage) || string.Equals(order.TargetLanguage, input.TargetLanguage, StringComparison.OrdinalIgnoreCase))) ?? new OrderSummaryResponse();
     }
 
     [Action("Get order", Description = "Get complete order details, deliverables, QC results, and delivery history.")]
