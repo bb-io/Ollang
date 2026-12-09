@@ -24,6 +24,7 @@ Ollang uses the production Integration API at `https://api-integration.ollang.co
 ### Orders
 
 - **Search orders** returns all orders matching optional text, type, name, date, and sorting filters. Pagination is handled automatically.
+- **Find order** returns the first order matching the provided search criteria.
 - **Get order** returns complete order metadata, documents, finance details, the latest QC evaluation, and delivery history.
 - **Create order** creates one order per target language from either an existing project or an uploaded source file.
 - **Request human review** submits an eligible completed or delivered order for professional review.
